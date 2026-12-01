@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculatrice scientifique</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="calc">
+  <div class="lcd" aria-live="polite">
+    <div class="flags" id="flags">DEG</div>
+    <div class="line" id="small"></div>
+    <div class="line" id="main">0</div>
+  </div>
+  <div class="keys" id="keys"></div>
+  <details>
+    <summary>Historique</summary>
+    <ol id="hist"></ol>
+  </details>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
