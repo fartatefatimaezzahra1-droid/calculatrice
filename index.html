@@ -3,23 +3,38 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Calculatrice scientifique</title>
+<title>Calculatrice</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main class="calc">
-  <div class="lcd" aria-live="polite">
-    <div class="flags" id="flags">DEG</div>
-    <div class="line" id="small"></div>
-    <div class="line" id="main">0</div>
-  </div>
-  <div class="keys" id="keys"></div>
-  <details>
-    <summary>Historique</summary>
-    <ol id="hist"></ol>
-  </details>
-</main>
+  <div class="screen" id="screen">0</div>
+  <div class="keys">
+    <button data-action="clear" class="clear">C</button>
+    <button data-action="back">⌫</button>
+    <button data-action="percent">%</button>
+    <button data-action="operator" data-value="÷" class="op">÷</button>
 
+    <button data-action="digit" data-value="7">7</button>
+    <button data-action="digit" data-value="8">8</button>
+    <button data-action="digit" data-value="9">9</button>
+    <button data-action="operator" data-value="×" class="op">×</button>
+
+    <button data-action="digit" data-value="4">4</button>
+    <button data-action="digit" data-value="5">5</button>
+    <button data-action="digit" data-value="6">6</button>
+    <button data-action="operator" data-value="−" class="op">−</button>
+
+    <button data-action="digit" data-value="1">1</button>
+    <button data-action="digit" data-value="2">2</button>
+    <button data-action="digit" data-value="3">3</button>
+    <button data-action="operator" data-value="+" class="op">+</button>
+
+    <button data-action="digit" data-value="0" class="zero">0</button>
+    <button data-action="dot">.</button>
+    <button data-action="equals" class="equals">=</button>
+  </div>
+</main>
 <script src="script.js"></script>
 </body>
 </html>
